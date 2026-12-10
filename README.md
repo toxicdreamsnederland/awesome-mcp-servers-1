@@ -29,6 +29,7 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** - Secure file operations with configurable access controls
 - **[Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** - Tools to read, search, and manipulate Git repositories
 - **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** - Knowledge graph-based persistent memory system
+- **[SQLPulse](https://github.com/toxicdreamsnederland/sqlpulse-mcp)** - Zero-LLM read-only PostgreSQL query firewall, EXPLAIN ANALYZE index advisor, and Supabase RLS security auditor MCP server.
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Dynamic and reflective problem-solving through thought sequences
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
 
@@ -83,6 +84,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Chart](https://github.com/antvis/mcp-server-chart)** - 🤖 A Model Context Protocol server for generating visual charts using [AntV](https://github.com/antvis).
 - **[Chroma](https://github.com/chroma-core/chroma-mcp)** - Embeddings, vector search, document storage, and full-text search with the open-source AI application database
 - **[Chroma Package Search](https://trychroma.com/package-search)** - Add to coding agents like Claude or Cursor to give them the ability to understand and better use thousands of dependencies.
+- **[CRAGuard](https://github.com/toxicdreamsnederland/craguard-sbom-mcp)** - EU Cyber Resilience Act (CRA) CycloneDX 1.6 SBOM, OSV.dev CVE/VEX & RFC 9116 `security.txt` compliance MCP server (Remote Streamable-HTTP & local stdio).
 - **[Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp)** - Predict anything with Chronulus AI forecasting and prediction agents.
 - **[CircleCI](https://github.com/CircleCI-Public/mcp-server-circleci)** - Enable AI Agents to fix build failures from CircleCI.
 - **[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse)** - Query your [ClickHouse](https://clickhouse.com/) database server.
